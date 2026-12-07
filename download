@@ -1,0 +1,4 @@
+ordenacao_sequencial
+ordenacao_sequencial.exe
+*.o
+# Os CSVs em resultados/ sao mantidos para documentar os experimentos.
