@@ -1,7 +1,6 @@
 GPU e experimentos
 
 IMD1116 — Computação de Alto Desempenho, 3ª unidade — IMD/UFRN
-Paulo Cesar da Rocha Ferreira Bezerra
 
 ## 1. Conteúdo e situação
 
