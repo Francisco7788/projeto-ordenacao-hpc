@@ -1,4 +1,4 @@
-# Parte de Paulo — GPU e experimentos
+GPU e experimentos
 
 IMD1116 — Computação de Alto Desempenho, 3ª unidade — IMD/UFRN
 Paulo Cesar da Rocha Ferreira Bezerra
